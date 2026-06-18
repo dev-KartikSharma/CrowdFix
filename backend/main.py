@@ -43,7 +43,7 @@ class Issue(BaseModel):
 mock_users_db: List[User] = []
 mock_issues_db: List[Issue] = [
     Issue(id=1, category="Pothole", title="Large pothole on Elm Street.", description="Near the park, very dangerous for cyclists.", address="Elm Street", reporter="test1", date=str(datetime.date(2025, 9, 10)), upvotes=12, status="submitted"),
-    Issue(id=2, category="Garbage", title="Overflowing trash can.", description="Main St corner trash can hasn't been emptied in a week.", address="Main St", reporter="test2", date=str(datetime.date(2025, 9, 11)), upvotes=5, status="in-progress"),
+    Issue(id=2, category="Garbage Dump", title="Uncollected Garbage in Sector 15", description="huge garbage pile behind the community hall. smells awful for days now. kids play near here. also a broken streetlight.", address="Behind the community hall, Sector 15.", reporter="test2", date=str(datetime.date(2025, 9, 11)), upvotes=5, status="in-progress"),
 ]
 
 

@@ -98,7 +98,7 @@ const AuthPage = ({ onLogin }) => {
                         <div>
                             <label htmlFor="confirm-password" className="text-sm font-medium text-black-300">Confirm Password</label>
                             <input id="confirm-password" type="password" required value={confirmPassword} onChange={e => setConfirmPassword(e.target.value)}
-                                className={`mt-2 block w-full px-4 py-3 bg-gray-300 border-gray-600 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:ring-2 ${error === "Passwords do not match." ? 'ring-2 ring-red-500' : 'focus:ring-green-500'}`}/>
+                                className={`mt-2 block w-full px-4 py-3 bg-gray-300 border-gray-600 rounded-lg text-black placeholder-gray-500 focus:outline-none focus:ring-2 ${error === "Passwords do not match." ? 'ring-2 ring-red-500' : 'focus:ring-green-500'}`}/>
                         </div>
                     )}
                      {error && <p className="text-sm text-red-400 text-center">{error}</p>}

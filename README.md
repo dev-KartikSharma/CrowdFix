@@ -4,6 +4,7 @@
 
 - [About](#about)
 - [Features](#features)
+- [Screenshots](#screenshots)
 - [Tech Stack](#tech-stack)
 - [Getting Started](#getting-started)
   - [Prerequisites](#prerequisites)
@@ -28,6 +29,17 @@ This project leverages the power of AI through the Gemini API to enhance user-su
 -   ✨ **AI-Powered Summaries**: Get a high-level overview of all reported issues at the click of a button.
 -   ✨ **AI Complaint Drafting**: Instantly generate a formal complaint email for any issue, ready to be sent to local authorities.
 
+## Screenshots
+
+### Login / Sign Up
+<img src="./assets/login.png" alt="Login and Signup Page" width="600" />
+
+### Home Page
+<img src="./assets/homepage.png" alt="CrowdFix Home Page" width="600" />
+
+### Reporting Page
+<img src="./assets/reporting.png" alt="Reporting Page" width="600" />
+
 ## Tech Stack
 
 -   **Frontend**: React.js
@@ -48,7 +60,7 @@ To get a local copy up and running, follow these simple steps.
 1.  **Clone the repository:**
 
     ```bash
-    git clone https://github.com/your-username/crowdfix.git
+    git clone [https://github.com/your-username/crowdfix.git](https://github.com/your-username/crowdfix.git)
     ```
 
 2.  **Navigate to the project directory:**
@@ -64,8 +76,8 @@ To get a local copy up and running, follow these simple steps.
     ```
 
 4.  **Set up your environment variables:**
-    *   Create a `.env` file in the root of the project.
-    *   Add your Gemini API key to the file:
+    * Create a `.env` file in the root of the project.
+    * Add your Gemini API key to the file:
 
     ```
     REACT_APP_GEMINI_API_KEY='your-api-key-here'
